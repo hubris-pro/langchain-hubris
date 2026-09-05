@@ -32,8 +32,10 @@ class ChatHubris(BaseChatOpenAI):
 
     Key init args — completion params:
         model: str
-            Name of the Hubris model to use, e.g. ``"claude-sonnet-5"``. See
-            the full catalog at https://hubris.pw/models.
+            Name of the Hubris model to use, e.g.
+            ``"anthropic/claude-sonnet-5"`` — always the full ``vendor/model``
+            form shown in the catalog at https://hubris.pw/models (there's no
+            alias resolution; an unprefixed name 404s).
         temperature: float
             Sampling temperature.
         max_tokens: Optional[int]
@@ -52,7 +54,7 @@ class ChatHubris(BaseChatOpenAI):
             from langchain_hubris import ChatHubris
 
             llm = ChatHubris(
-                model="claude-sonnet-5",
+                model="anthropic/claude-sonnet-5",
                 temperature=0,
             )
 
