@@ -11,13 +11,13 @@ from langchain_openai.chat_models.base import BaseChatOpenAI
 from pydantic import ConfigDict, Field, SecretStr, model_validator
 from typing_extensions import Self
 
-DEFAULT_API_BASE = "https://api.hubris.pw/v1"
+DEFAULT_API_BASE = "https://api.hubris.pro/v1"
 
 
 class ChatHubris(BaseChatOpenAI):
     """Hubris chat model integration.
 
-    `Hubris <https://hubris.pw>`__ is a ruble-billed, OpenAI-compatible LLM
+    `Hubris <https://hubris.pro>`__ is a ruble-billed, OpenAI-compatible LLM
     gateway giving access to 400+ models (OpenAI, Anthropic, Google, and more)
     behind a single API key.
 
@@ -34,7 +34,7 @@ class ChatHubris(BaseChatOpenAI):
         model: str
             Name of the Hubris model to use, e.g.
             ``"anthropic/claude-sonnet-5"`` — always the full ``vendor/model``
-            form shown in the catalog at https://hubris.pw/models (there's no
+            form shown in the catalog at https://hubris.pro/models (there's no
             alias resolution; an unprefixed name 404s).
         temperature: float
             Sampling temperature.
@@ -63,7 +63,7 @@ class ChatHubris(BaseChatOpenAI):
 
             llm.invoke("Write a haiku about the sea.")
 
-    See the `Hubris integration docs <https://hubris.pw/docs/integrations/langchain>`__
+    See the `Hubris integration docs <https://hubris.pro/docs/integrations/langchain>`__
     for streaming, tool calling, and structured output examples — all of it
     comes for free from :class:`~langchain_openai.chat_models.base.BaseChatOpenAI`.
     """

@@ -1,6 +1,6 @@
 # langchain-hubris
 
-This package contains the LangChain integration with [Hubris](https://hubris.pw) — a ruble-billed, OpenAI-compatible LLM gateway giving access to 400+ models (OpenAI, Anthropic, Google, and more) behind a single API key.
+This package contains the LangChain integration with [Hubris](https://hubris.pro) — a ruble-billed, OpenAI-compatible LLM gateway giving access to 400+ models (OpenAI, Anthropic, Google, and more) behind a single API key.
 
 ## Installation
 
@@ -8,11 +8,11 @@ This package contains the LangChain integration with [Hubris](https://hubris.pw)
 pip install -U langchain-hubris
 ```
 
-And set your `HUBRIS_API_KEY` environment variable — create one at [hubris.pw/keys](https://hubris.pw/keys).
+And set your `HUBRIS_API_KEY` environment variable — create one at [hubris.pro/keys](https://hubris.pro/keys).
 
 ## Chat Models
 
-`ChatHubris` exposes the full model catalog at [hubris.pw/models](https://hubris.pw/models):
+`ChatHubris` exposes the full model catalog at [hubris.pro/models](https://hubris.pro/models):
 
 ```python
 from langchain_hubris import ChatHubris
@@ -27,4 +27,4 @@ Model IDs always use the full `vendor/model` form shown in the catalog — there
 
 ## Documentation
 
-Full docs: [hubris.pw/docs/integrations/langchain](https://hubris.pw/docs/integrations/langchain)
+Full docs: [hubris.pro/docs/integrations/langchain](https://hubris.pro/docs/integrations/langchain)

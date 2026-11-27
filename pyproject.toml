@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "langchain-hubris"
-version = "0.1.1"
+version = "0.1.2"
 description = "An integration package connecting Hubris and LangChain"
 readme = "README.md"
 license = { text = "MIT" }
@@ -16,8 +16,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://hubris.pw"
-Documentation = "https://hubris.pw/docs/integrations/langchain"
+Homepage = "https://hubris.pro"
+Documentation = "https://hubris.pro/docs/integrations/langchain"
 Repository = "https://github.com/Aimagine-life/langchain-hubris"
 Issues = "https://github.com/Aimagine-life/langchain-hubris/issues"
 

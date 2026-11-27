@@ -21,6 +21,6 @@ class TestChatHubrisUnit(ChatModelUnitTests):
             {"model": "anthropic/claude-sonnet-5"},
             {
                 "api_key": "api_key",
-                "api_base": "https://api.hubris.pw/v1",
+                "api_base": "https://api.hubris.pro/v1",
             },
         )
