@@ -18,8 +18,8 @@ dependencies = [
 [project.urls]
 Homepage = "https://hubris.pro"
 Documentation = "https://hubris.pro/docs/integrations/langchain"
-Repository = "https://github.com/wildbots-dev/langchain-hubris"
-Issues = "https://github.com/wildbots-dev/langchain-hubris/issues"
+Repository = "https://github.com/hubris-pro/langchain-hubris"
+Issues = "https://github.com/hubris-pro/langchain-hubris/issues"
 
 [project.optional-dependencies]
 test = [
